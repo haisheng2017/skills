@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; frame-src 'self' blob: about:; base-uri 'none'; form-action 'none'">
+<title>技术方案图解 · 离线工作台</title>
+<style>@@STYLE@@</style>
+</head>
+<body>
+<header>
+ <div class="identity"><svg aria-hidden="true" width="35" height="36" viewBox="0 0 33 35" fill="none"><path d="m1 23 15.5 8.8L32 23" stroke="#633eb1" stroke-width="3.3"/><path d="m1 16 15.5 8.8L32 16" stroke="#007567" stroke-width="3.3"/><path d="M1 9 16.5.5 32 9l-15.5 8.7Z" fill="#2056b2"/></svg>
+ <div><h1>技术方案图解</h1><span>离线工作台　/　1.1</span></div></div>
+ <p>先将材料脱敏，再把必要的摘录和提示词交给模型。将返回的 JSON 粘贴到源稿区。</p>
+ <button id="guide">查看与复制提示词</button>
+</header>
+<main>
+ <section class="panel source">
+  <div class="row"><h2>内容源稿</h2><button class="sub" id="open" title="支持 JSON 和本工作台导出的可编辑 HTML">导入 JSON 或 HTML</button><input type="file" id="source-file" accept=".json,.txt,.html,.htm,application/json,text/html" hidden></div>
+  <div class="controls">
+   <label for="example">载入示例</label>
+   <select id="example" aria-label="载入示例"></select>
+   <button id="restore" class="sub">载入</button>
+  </div>
+  <label class="sr" for="source">图文稿 JSON</label>
+  <textarea autocomplete="off" spellcheck="false" wrap="soft" id="source"></textarea>
+  <div class="row actions"><button class="sub" id="pretty">整理格式</button><button class="primary" id="build">生成预览</button></div>
+  <div id="notice" role="status" aria-live="polite"></div>
+  <button id="repair" class="sub" hidden>复制给模型的修正要求</button>
+ </section>
+ <section class="panel output">
+  <div class="row tools"><h2>阅读预览</h2>
+   <div class="box"><button id="focus">放大预览</button><button id="save" title="保留所有折叠内容和可重新导入的 JSON">可编辑 HTML</button><button id="zip" title="包括完整源稿、Markdown、可编辑 HTML 和各张图">源文件包</button><button id="share" class="primary" title="仅包含图文与导航，下载后请复核可见内容">导出分享版</button></div>
+  </div>
+  <iframe id="preview" title="离线阅读版可交互预览" sandbox="allow-scripts allow-modals" referrerpolicy="no-referrer"></iframe>
+  <div class="foot"><span>分享版不含源稿与折叠详情，无法重新导入。</span><span id="report"></span></div>
+ </section>
+</main>
+<footer>工作台在本地处理文件。可编辑 HTML 和源文件包包含完整源稿。分享前请人工核对名称、图文与数据组合。</footer>
+<dialog id="instructions" aria-labelledby="ins-title"><div class="row"><h2 id="ins-title">跨模型提示词与写作规范</h2><button id="dismiss" aria-label="关闭">关闭</button></div>
+ <div class="row choices" role="group" aria-label="选择用途">
+  <button data-mode="full" aria-pressed="true">新建图文稿</button>
+  <button data-mode="one" aria-pressed="false">只画一张</button>
+  <button data-mode="edit" aria-pressed="false">局部修订</button>
+  <button data-mode="review" aria-pressed="false">审稿</button>
+  <button data-mode="spec" aria-pressed="false">写作与视觉规范</button>
+ </div>
+ <p id="use"></p>
+ <textarea readonly spellcheck="false" id="prompt" aria-label="当前提示词或规范"></textarea>
+ <div class="row"><button id="promptFile">下载提示词</button><button class="primary" id="copy">复制提示词</button></div>
+</dialog>
+<script>@@ENGINE@@</script>
+<script>const provided=@@CONTENT@@;
+@@STUDIO@@</script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+interface:
+  display_name: "技术方案图解"
+  short_description: "把技术材料整理成以图为主的评审稿，生成可离线阅读与打印的 HTML"
+  default_prompt: "请用 $visual-tech-review 先将材料脱敏，再生成图解评审稿。区分现状、限制和提案，交付不含源稿的分享版 HTML。"

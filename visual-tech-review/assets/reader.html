@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>$title</title>
+<style>$css</style>
+</head>
+<body>
+<a href="#main" class="skip">跳到正文</a>
+<header class="mobile"><a href="#top">$logo <strong>$brand</strong></a><button type="button" id="menu" aria-expanded="false" aria-controls="side">目录　☰</button></header>
+<div id="shell">
+<aside id="side">
+<div class="pad">
+<a href="#top" class="brand">$logo <span><strong>$brand</strong><small>$category</small></span></a>
+<nav aria-label="章节导航">$nav</nav>
+$extras
+<div class="sidefoot"><button id="toggle" aria-expanded="false" type="button">展开所有细节</button><button id="print" type="button">打印图解</button></div>
+</div>
+</aside>
+<div id="shade"></div>
+<main id="main">
+<div class="hero" id="top">
+<div class="eyebrow"><span>$category</span><i></i>$meta</div>
+<h1>$title</h1>
+<p class="decision">$decision</p>
+$gloss
+</div>
+<div id="check-display" hidden role="alert"></div>
+$sections
+<div class="tail"><a class="top" href="#top">回到开头 ↑</a></div>
+
+</main>
+</div>
+<dialog id="viewer" aria-label="放大查看图解">
+<div class="viewer-inner">
+<div class="controls"><strong id="view-name"></strong><div class="zooms"><button type="button" id="smaller" aria-label="缩小">−</button><button type="button" id="fit" aria-label="恢复适应页面">适应</button><button type="button" id="larger" aria-label="放大">＋</button></div><button type="button" id="close" aria-label="关闭">✕</button></div>
+<div id="scroller"><div id="canvas"></div></div>
+<div class="bottom"><button id="prev" type="button">←　上一图</button><span id="counter" aria-live="polite"></span><button id="next" type="button">下一图　→</button></div>
+</div></dialog>
+$source
+<script>$js</script>
+</body>
+</html>
