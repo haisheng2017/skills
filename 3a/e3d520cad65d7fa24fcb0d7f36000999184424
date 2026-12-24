@@ -1,0 +1,48 @@
+visual-tech-review/SKILL.md
+  h_3cc31ac952fe0d 1-48
+visual-tech-review/agents/openai.yaml
+  h_3cc31ac952fe0d 1-4
+visual-tech-review/assets/minimal.json
+  h_3cc31ac952fe0d 1-49
+visual-tech-review/assets/reader.css
+  h_3cc31ac952fe0d 1-1120
+visual-tech-review/assets/reader.html
+  h_3cc31ac952fe0d 1-47
+visual-tech-review/assets/reader.js
+  h_3cc31ac952fe0d 1-248
+visual-tech-review/assets/showcase.json
+  h_3cc31ac952fe0d 1-697
+visual-tech-review/assets/studio.css
+  h_3cc31ac952fe0d 1-388
+visual-tech-review/assets/studio.html
+  h_3cc31ac952fe0d 1-57
+visual-tech-review/assets/studio.js
+  h_3cc31ac952fe0d 1-333
+visual-tech-review/references/prompt.md
+  h_3cc31ac952fe0d 1-109
+visual-tech-review/references/review.schema.json
+  h_3cc31ac952fe0d 1-1539
+visual-tech-review/references/style-spec.md
+  h_3cc31ac952fe0d 1-150
+visual-tech-review/scripts/compose.js
+  h_3cc31ac952fe0d 1-326
+visual-tech-review/scripts/figures.js
+  h_3cc31ac952fe0d 1-537
+visual-tech-review/scripts/render.cjs
+  h_3cc31ac952fe0d 1-144
+visual-tech-review/scripts/schema.js
+  h_3cc31ac952fe0d 1-278
+visual-tech-review/scripts/selftest.cjs
+  h_3cc31ac952fe0d 1-156
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "3ae3d520cad65d7fa24fcb0d7f36000999184424",
+  "prompts": {},
+  "humans": {
+    "h_3cc31ac952fe0d": {
+      "author": "斐霁 <menglinhao.mlh@antgroup.com>"
+    }
+  }
+}
