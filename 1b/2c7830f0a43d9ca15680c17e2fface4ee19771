@@ -1,0 +1,14 @@
+README.md
+  h_3cc31ac952fe0d 1-38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "1b2c7830f0a43d9ca15680c17e2fface4ee19771",
+  "prompts": {},
+  "humans": {
+    "h_3cc31ac952fe0d": {
+      "author": "斐霁 <menglinhao.mlh@antgroup.com>"
+    }
+  }
+}
